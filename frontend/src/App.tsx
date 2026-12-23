@@ -11,7 +11,7 @@ import Technologies from "@/components/Technologies"
 
 // Page order is the narrative spine: who Christian is -> why he's
 // different (experience + credentials) -> what he's built -> what he
-// specializes in -> see it in action -> how to reach him.
+// specializes in -> see it in action -> how to reach Him.
 export default function App() {
   return (
     <>
